@@ -86,11 +86,13 @@ Glass: rgba(16, 22, 28, 0.65) (Semi-transparent)
 
 ```reStructuredText
 /
+├── assets              # Resource files
+├── LICENSE             # LICENSE file
 ├── index.html          # Main page file
-├── styles.css          # Stylesheet file
+├── README.md           # Project documentation (English)
+├── README_CN.md        # Project documentation (Chinese)
 ├── script.js           # Interactive logic file
-├── README_CN.md        # Project documentation in Chinese
-└── README.md           # Project documentation in English
+└── styles.css          # Stylesheet file
 ```
 
 ## 🚀 Deployment Instructions

@@ -79,11 +79,13 @@
 
 ```reStructuredText
 /
+├── assets              # 资源文件
+├── LICENSE             # LICENSE文件
 ├── index.html          # 主页面文件
-├── styles.css          # 样式表文件
-├── script.js           # 交互逻辑文件
+├── README.md           # 项目英文说明文档
 ├── README_CN.md        # 项目中文说明文档
-└── README.md           # 项目英文说明文档
+├── script.js           # 交互逻辑文件
+└── styles.css          # 样式表文件
 ```
 
 ## 🚀 部署说明
