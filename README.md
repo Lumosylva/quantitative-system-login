@@ -1,115 +1,133 @@
-# 量化交易系统登录界面
+# Quantitative Trading System Login Interface
 
-## 🌟 项目概述
+<p align="center">
+  English |
+  <a href="README_CN.md">简体中文</a>
+</p>
 
-这是一个专为量化交易系统设计的现代化登录界面，采用深色主题和动态背景效果，营造专业且富有科技感的用户体验。
+![login](assets/login_en.png)
 
-## ✨ 核心特性
+## 🌟 Project Overview
 
-### 🎨 视觉设计
-- **深色主题**: 专为金融交易环境优化的深色配色方案
-- **玻璃拟物效果**: 中央登录卡片采用磨砂玻璃背景，backdrop-filter实现专业级视觉效果
-- **动态背景**: 包含数据流、粒子效果、横向流动线和交易信号线的多重动画背景
+This is a modern login interface designed specifically for quantitative trading systems, featuring a dark theme and dynamic background effects to create a professional and technologically advanced user experience. ## ✨ Core Features
 
-### 🌊 背景动画系统
-1. **垂直数据流**: 10条不同位置的数据流，从上到下流动，营造数据传输感
-2. **横向数据流**: 4条水平流动的线条，模拟市场数据横向传播
-3. **交易粒子**: 8个红绿双色粒子，代表股市涨跌
-4. **交易信号**: 3个脉冲信号点，模拟交易信号提醒
-5. **渐变背景**: 20秒循环的微妙背景色彩变化
+### 🎨 Visual Design
 
-### 🎛️ 交互功能
-- **双语言支持**: 简体中文/英文切换
-- **登录/注册切换**: 流畅的Tab切换动画
-- **智能表单验证**: 实时验证邮箱格式、密码强度等
-- **密码可见性切换**: 点击眼睛图标显示/隐藏密码
-- **记住账号功能**: 本地存储账号信息
-- **忘记密码**: 弹窗提示联系管理员
+- **Dark Theme**: A dark color scheme optimized for financial trading environments
+- **Glassmorphism Effect**: The central login card features a frosted glass background, achieving a professional visual effect using backdrop-filter
+- **Dynamic Background**: Multiple animated backgrounds including data streams, particle effects, horizontal flowing lines, and trading signal lines
 
-### 📱 响应式设计
-- **桌面端**: 完整功能体验
-- **移动端**: 优化性能，隐藏复杂动画
+### 🌊 Background Animation System
 
-## 🛠️ 技术实现
+1. **Vertical Data Streams**: 10 data streams in different positions flowing from top to bottom, creating a sense of data transmission
+2. **Horizontal Data Streams**: 4 horizontally flowing lines simulating the horizontal propagation of market data
+3. **Trading Particles**: 8 red and green particles representing stock market fluctuations
+4. **Trading Signals**: 3 pulsating signal points simulating trading signal alerts
+5. **Gradient Background**: Subtle background color changes looping every 20 seconds
 
-### 前端技术栈
-- **HTML5**: 语义化结构
-- **CSS3**: 现代样式特性（Flexbox, Grid, Backdrop-filter）
-- **JavaScript ES6+**: 模块化交互逻辑
-- **Google Fonts**: Inter字体系列
+### 🎛️ Interactive Features
 
-### CSS特性
-- **CSS变量**: 统一样式管理
-- **关键帧动画**: 流畅的交互动画
-- **媒体查询**: 响应式适配
-- **Backdrop-filter**: 玻璃拟物效果
+- **Dual Language Support**: Simplified Chinese/English switching
+- **Login/Registration Switching**: Smooth tab switching animation
+- **Smart Form Validation**: Real-time validation of email format, password strength, etc.
+- **Password Visibility Toggle**: Click the eye icon to show/hide the password
+- **Remember Account Function**: Local storage of account information
+- **Forgot Password**: Pop-up prompt to contact the administrator
 
-### JavaScript功能
-- **国际化支持**: 中英文文本切换
-- **表单验证**: 实时输入验证
-- **本地存储**: 记住账号功能
-- **事件处理**: 完整的用户交互
+### 📱 Responsive Design
 
-## 🎨 设计系统
+- **Desktop**: Full functionality experience
+- **Mobile**: Optimized performance, complex animations hidden
 
-### 色彩规范
+## 🛠️ Technical Implementation
+
+### Frontend Technology Stack
+
+- **HTML5**: Semantic structure
+- **CSS3**: Modern styling features (Flexbox, Grid, Backdrop-filter)
+- **JavaScript ES6+**: Modular interactive logic
+- **Google Fonts**: Inter font family
+
+### CSS Features
+
+- **CSS Variables**: Unified style management
+- **Keyframe Animations**: Smooth interactive animations
+- **Media Queries**: Responsive adaptation
+- **Backdrop-filter**: Glassmorphism effect
+
+### JavaScript Functions
+
+- **Internationalization Support**: Chinese and English text switching
+- **Form Validation**: Real-time input validation
+- **Local Storage**: Remember account function
+- **Event Handling**: Complete user interaction
+
+## 🎨 Design System
+
+### Color Specifications
+
 ```css
-主色调: #007BFF (科技蓝)
-深色: #0056B3 (深蓝)
-绿色: #28A745 (上涨)
-红色: #DC3545 (下跌)
-背景: #05080A (深黑)
-玻璃: rgba(16, 22, 28, 0.65) (半透明)
+Primary Color: #007BFF (Tech Blue)
+Dark Color: #0056B3 (Dark Blue)
+Green: #28A745 (Upward Trend)
+Red: #DC3545 (Downward Trend)
+Background: #05080A (Deep Black)
+Glass: rgba(16, 22, 28, 0.65) (Semi-transparent)
 ```
 
-### 动画系统
-- **数据流**: 6秒垂直流动，2px宽度
-- **粒子**: 8秒浮动动画，红绿双色
-- **信号**: 4秒脉冲效果，模拟交易提醒
-- **背景**: 20秒微妙色彩渐变
+### Animation System
 
-## 📁 文件结构
+- **Data Flow**: 6-second vertical flow, 2px width
+- **Particles**: 8-second floating animation, red and green colors
+- **Signal**: 4-second pulse effect, simulating trading alerts
+- **Background**: 20-second subtle color gradient
 
-```
+## 📁 File Structure
+
+```reStructuredText
 /
-├── index.html          # 主页面文件
-├── styles.css          # 样式表文件
-├── script.js           # 交互逻辑文件
-└── README.md           # 项目说明文档
+├── index.html          # Main page file
+├── styles.css          # Stylesheet file
+├── script.js           # Interactive logic file
+├── README_CN.md        # Project documentation in Chinese
+└── README.md           # Project documentation in English
 ```
 
-## 🚀 部署说明
+## 🚀 Deployment Instructions
 
-### 静态部署
-- 直接上传所有文件到Web服务器
-- 确保服务器支持HTML5和现代CSS特性
-- 配置HTTPS以支持backdrop-filter效果
+### Static Deployment
 
-### 性能优化
-- 移动端自动禁用复杂动画
-- 使用CSS变量减少重复计算
-- 优化动画帧率保证流畅性
+- Upload all files directly to the web server
+- Ensure the server supports HTML5 and modern CSS features
+- Configure HTTPS to support backdrop-filter effects
 
-## 🔧 浏览器兼容性
+### Performance Optimization
 
-- **Chrome 76+**: 完整功能支持
-- **Firefox 103+**: 完整功能支持
-- **Safari 14+**: 完整功能支持
-- **Edge 79+**: 完整功能支持
+- Complex animations are automatically disabled on mobile devices
+- Use CSS variables to reduce redundant calculations
+- Optimize animation frame rate for smoothness
 
-## 🎯 设计理念
+## 🔧 Browser Compatibility
 
-这个登录界面体现了量化交易的核心特征：
+- **Chrome 76+**: Full functionality support
+- **Firefox 103+**: Full functionality support
+- **Safari 14+**: Full functionality support
+- **Edge 79+**: Full functionality support
 
-1. **专业性**: 深色主题适合长时间交易使用
-2. **动态性**: 流动的数据和粒子代表实时市场
-3. **红绿配色**: 符合股市涨跌的传统颜色
-4. **科技感**: 玻璃拟物和流畅动画营造未来感
-5. **实用性**: 完整的功能性登录系统
+## 🎯 Design Philosophy
 
-## 📞 支持与反馈
+This login interface embodies the core characteristics of quantitative trading:
 
-如需定制或有任何问题，请联系开发团队。
+1. **Professionalism**: The dark theme is suitable for long-term trading use
+2. **Dynamism**: Flowing data and particles represent real-time market data
+3. **Red and Green Color Scheme**: Consistent with traditional stock market colors for gains and losses
+4. **Technological Feel**: Glassmorphism and smooth animations create a futuristic feel
+5. **Practicality**: A fully functional login system
+
+## 📞 Support and Feedback
+
+For customization or any questions, please contact the development team.
 
 ---
-**量化交易系统登录界面** - 专业、动态、用户友好
+
+**Quantitative Trading System Login Interface** - Professional, Dynamic, User-Friendly
